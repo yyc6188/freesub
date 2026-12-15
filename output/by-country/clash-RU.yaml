@@ -13,18 +13,16 @@ proxies:
   udp: true
 - name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
   type: vless
-  server: 37.139.40.128
+  server: 80.66.79.158
   port: 443
-  uuid: ffa07fbb-a027-40ce-a857-a73a1c2ead8b
+  uuid: 70dbe40d-1974-49ab-a293-cf6063298321
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: notes128.gazette.help
-  network: ws
-  ws-opts:
-    path: /api/notes/v128-fi
-    headers:
-      Host: notes128.gazette.help
+  reality-opts:
+    public-key: Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24
+  servername: 90ac46t.msk1.safetunn.shop
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
