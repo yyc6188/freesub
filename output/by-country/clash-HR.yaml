@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 82.47.142.6
 - name: 🇭🇷 HR 02 - xiaohe
   type: ss
   server: 82.47.142.9
